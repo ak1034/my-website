@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f5f1" />
+    <meta
+      name="description"
+      content="권동환의 개인 소개 페이지입니다."
+    />
+    <title>권동환 — 소개</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <a class="brand" href="#home" aria-label="권동환 소개 홈">권<span>DH</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="sr-only">메뉴 열기</span>
+        <i></i><i></i>
+      </button>
+      <nav class="nav" id="primary-nav" aria-label="주요 메뉴">
+        <a href="#projects">PROJECTS <sup>01</sup></a>
+        <a href="#step-04">ABOUT <sup>02</sup></a>
+        <a href="#contact">CONTACT <sup>03</sup></a>
+      </nav>
+      <a class="header-cta" href="#contact">프로필 보기 <span>↘</span></a>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="kicker"><span class="pulse"></span> 안녕하세요, 권동환입니다</p>
+            <h1>저를 소개하는<br />작은 <span class="highlight">페이지</span>.</h1>
+            <p class="intro">
+              저에 대한 몇 가지 정보와<br />
+              일상의 이야기를 담았습니다.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-dark" href="#projects">내 정보 보기 <span>↓</span></a>
+              <a class="text-link" href="#about">자세히 보기 <span>↗</span></a>
+            </div>
+          </div>
+          <div class="hero-visual" aria-label="권동환의 이름을 활용한 그래픽">
+            <div class="visual-top"><span>A LITTLE<br />ABOUT ME</span><span>AGE<br />18</span></div>
+            <div class="shape shape-back"></div>
+            <div class="shape shape-front"><span>동</span></div>
+            <span class="orbit orbit-one"></span>
+            <span class="orbit orbit-two"></span>
+            <span class="star star-one">✳</span>
+            <span class="star star-two">✳</span>
+            <span class="visual-bottom">A PROFILE BY DONGHWAN KWON</span>
+          </div>
+          <div class="hero-foot"><span>SCROLL TO EXPLORE</span><span class="foot-line"></span><span>PROFILE</span></div>
+        </div>
+      </section>
+
+      <section class="projects section-pad" id="projects">
+        <div class="section-top">
+          <div>
+            <p class="section-label"><span>01</span> MY PROFILE</p>
+            <h2>저를 하나씩<br /><em>소개할게요.</em></h2>
+          </div>
+          <p class="section-aside">기본 정보부터 연락처까지,<br />일곱 단계로 나눠 정리했습니다.</p>
+        </div>
+        <ol class="profile-steps">
+          <li class="profile-step" id="step-01">
+            <span class="step-number">01</span>
+            <span class="step-label">NAME</span>
+            <strong class="step-value">권동환</strong>
+            <span class="step-mark">✳</span>
+          </li>
+          <li class="profile-step" id="step-02">
+            <span class="step-number">02</span>
+            <span class="step-label">AGE</span>
+            <strong class="step-value">18살</strong>
+            <span class="step-mark">✳</span>
+          </li>
+          <li class="profile-step" id="step-03">
+            <span class="step-number">03</span>
+            <span class="step-label">SCHOOL</span>
+            <strong class="step-value">교과 성적 우수</strong>
+            <span class="step-mark">✳</span>
+          </li>
+          <li class="profile-step" id="step-04">
+            <span class="step-number">04</span>
+            <span class="step-label">FAMILY</span>
+            <strong class="step-value">나 · 아빠 · 엄마 · 누나</strong>
+            <span class="step-mark">✳</span>
+          </li>
+          <li class="profile-step" id="step-05">
+            <span class="step-number">05</span>
+            <span class="step-label">SHOE SIZE</span>
+            <strong class="step-value">285</strong>
+            <span class="step-mark">✳</span>
+          </li>
+          <li class="profile-step" id="step-06">
+            <span class="step-number">06</span>
+            <span class="step-label">MY PHONE</span>
+            <strong class="step-value">Galaxy S26+</strong>
+            <span class="step-mark">✳</span>
+          </li>
+          <li class="profile-step" id="step-07">
+            <span class="step-number">07</span>
+            <span class="step-label">PHONE NUMBER</span>
+            <a class="step-value phone-link" href="tel:01043701804">010-4370-1804</a>
+            <span class="step-mark">↗</span>
+          </li>
+        </ol>
+      </section>
+
+      <section class="contact section-pad" id="contact">
+        <div class="contact-head">
+          <p class="section-label"><span>03</span> CONTACT</p>
+          <span class="contact-decoration">↘</span>
+        </div>
+        <h2>방문해 주셔서<br /><em>고맙습니다.</em></h2>
+        <div class="contact-foot">
+          <p>권동환의 소개 페이지였습니다.<br />연락처를 추가하고 싶다면 이메일 주소를 수정해 주세요.</p>
+          <a class="contact-email" href="mailto:your-email@example.com">your-email@example.com <span>↗</span></a>
+        </div>
+        <div class="contact-links">
+          <span>권동환 — PERSONAL PROFILE</span>
+          <div></div>
+          <span>© 2026</span>
+        </div>
+      </section>
+    </main>
+
+  </body>
+</html>
